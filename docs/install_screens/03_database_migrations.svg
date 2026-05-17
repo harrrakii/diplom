@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="300" viewBox="0 0 980 300">
+  <rect width="980" height="300" rx="0" fill="#242424"/>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 30px; font-weight: 700; }
+    .plain { fill: #c8c8c8; }
+    .cmd { fill: #ffae00; }
+  </style>
+  <text x="24" y="45"><tspan class="cmd">sudo</tspan><tspan class="plain"> -u postgres psql</tspan></text>
+  <text x="24" y="90"><tspan class="plain">CREATE DATABASE top_messenger;</tspan></text>
+  <text x="24" y="135"><tspan class="plain">CREATE USER top_user WITH PASSWORD '********';</tspan></text>
+  <text x="24" y="180"><tspan class="plain">GRANT ALL PRIVILEGES ON DATABASE top_messenger TO top_user;</tspan></text>
+  <text x="24" y="225"><tspan class="plain">cp .env.example .env</tspan></text>
+  <text x="24" y="270"><tspan class="plain">python manage.py migrate</tspan></text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="165" viewBox="0 0 980 165">
+  <rect width="980" height="165" rx="0" fill="#242424"/>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 30px; font-weight: 700; }
+    .plain { fill: #c8c8c8; }
+    .cmd { fill: #ffae00; }
+  </style>
+  <text x="24" y="45"><tspan class="cmd">sudo</tspan><tspan class="plain"> nginx -t</tspan></text>
+  <text x="24" y="90"><tspan class="cmd">sudo</tspan><tspan class="plain"> systemctl restart nginx</tspan></text>
+  <text x="24" y="135"><tspan class="cmd">sudo</tspan><tspan class="plain"> certbot --nginx -d top-messenger.cc</tspan></text>
+</svg>

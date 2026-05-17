@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="120" viewBox="0 0 660 120">
+  <rect width="660" height="120" rx="0" fill="#242424"/>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 30px; font-weight: 700; }
+    .plain { fill: #c8c8c8; }
+    .cmd { fill: #ffae00; }
+  </style>
+  <text x="24" y="48"><tspan class="cmd">open</tspan><tspan class="plain"> https://top-messenger.cc/</tspan></text>
+  <text x="24" y="93" class="plain">https://top-messenger.cc/</text>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python -c \"import cryptography; print\\(cryptography.__version__\\)\")",
+      "Bash(.venv/bin/python -c \"import django; print\\('django', django.get_version\\(\\)\\)\")",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(.venv/bin/python -c \"import os, base64; print\\(base64.b64encode\\(os.urandom\\(32\\)\\).decode\\(\\)\\)\")",
+      "Bash(.venv/bin/python manage.py makemigrations messenger --dry-run)",
+      "Bash(.venv/bin/python manage.py makemigrations messenger)",
+      "Bash(.venv/bin/python -c ' *)",
+      "Bash(.venv/bin/python manage.py migrate messenger)",
+      "Bash(.venv/bin/python manage.py check)",
+      "Bash(.venv/bin/python -m pytest -x)",
+      "Bash(.venv/bin/python -m pytest messenger/tests.py::MessageEncryptionTest -v)",
+      "Bash(.venv/bin/python -m pytest)",
+      "Bash(.venv/bin/python manage.py check --deploy)",
+      "Bash(/Users/kira01106gmail.com/Downloads/LastKursach-main/.venv/bin/python -c \"import os, base64; print\\(base64.b64encode\\(os.urandom\\(32\\)\\).decode\\(\\)\\)\")",
+      "Bash(/Users/kira01106gmail.com/Downloads/LastKursach-main/.venv/bin/python -m pytest -x)",
+      "Bash(.venv/bin/python -m pytest --co)",
+      "Bash(.venv/bin/python manage.py runserver 127.0.0.1:8765)",
+      "Bash(curl -s -X POST http://127.0.0.1:8765/api/token/ -H 'Content-Type: application/json' -d '{\"username\":\"admin\",\"password\":\"admin\"}')",
+      "Bash(.venv/bin/python manage.py shell -c ' *)",
+      "Bash(curl -s -X POST http://127.0.0.1:8765/api/token/ -H 'Content-Type: application/json' -d '{\"username\":\"manager1\",\"password\":\"test12345\"}')",
+      "Bash(.venv/bin/python -m json.tool)",
+      "Bash(kill %1)",
+      "Bash(pkill -f \"manage.py runserver 127.0.0.1:8765\")",
+      "Bash(.venv/bin/python -m pytest messenger/tests.py::StudentExcelImportTest::test_import_students_excel -v)",
+      "Bash(.venv/bin/python -m pytest messenger/tests.py::PIIEncryptionTest -v)"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
+  <rect width="900" height="210" rx="0" fill="#242424"/>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 30px; font-weight: 700; }
+    .plain { fill: #c8c8c8; }
+    .cmd { fill: #ffae00; }
+  </style>
+  <text x="24" y="45"><tspan class="plain">python3 -m venv .venv</tspan></text>
+  <text x="24" y="90"><tspan class="cmd">source</tspan><tspan class="plain"> .venv/bin/activate</tspan></text>
+  <text x="24" y="135"><tspan class="plain">pip install --upgrade pip</tspan></text>
+  <text x="24" y="180"><tspan class="plain">pip install -r requirements.txt</tspan></text>
+</svg>

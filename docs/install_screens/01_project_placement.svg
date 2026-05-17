@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="210" viewBox="0 0 920 210">
+  <rect width="920" height="210" rx="0" fill="#242424"/>
+  <style>
+    text { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 30px; font-weight: 700; }
+    .plain { fill: #c8c8c8; }
+    .cmd { fill: #ffae00; }
+  </style>
+  <text x="24" y="45" class="plain">ssh root@45.131.214.100</text>
+  <text x="24" y="90"><tspan class="cmd">cd</tspan><tspan class="plain"> /opt</tspan></text>
+  <text x="24" y="135"><tspan class="plain">git </tspan><tspan class="cmd">clone</tspan><tspan class="plain"> &lt;ссылка-на-репозиторий&gt; top-messenger</tspan></text>
+  <text x="24" y="180"><tspan class="cmd">cd</tspan><tspan class="plain"> top-messenger</tspan></text>
+</svg>

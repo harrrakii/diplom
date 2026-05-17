@@ -1,0 +1,1760 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$pEEF22CcNQLVij6bSPwrZy$xzSSjj+OlJAjrBnICMfk3v5a+K39C+rcqSoXCohdL0k=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "harrraki",
+    "first_name": "",
+    "last_name": "",
+    "email": "kira01106@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-04-22T11:25:17.907Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$6PLStPZPtQvFh8i0NUNV6M$KtZQ2JOshsYJcbQCxoLhz0I0yiFqY5ya8yCx2v0nfhQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "savkovak",
+    "first_name": "Кира",
+    "last_name": "Савкова",
+    "email": "mcke@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-22T11:33:30.562Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$x0hBZ3pyyjlFTYDlQcjXAR$J5sKAshQ3YiT0GUEv0wvhfgMJiC77gBdVqMtjB07udY=",
+    "last_login": "2026-05-12T07:37:20.275Z",
+    "is_superuser": false,
+    "username": "metod1",
+    "first_name": "",
+    "last_name": "",
+    "email": "metod@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-22T11:36:03.250Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$U58Ca34TB4mMHMnuJZ0ypd$SmIyGOyYRUZDW+bxAR0svUEdcfEaHgOWJP5GysR9Uoo=",
+    "last_login": "2026-05-12T15:24:33.359Z",
+    "is_superuser": false,
+    "username": "manager1",
+    "first_name": "",
+    "last_name": "",
+    "email": "manager@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-22T11:36:25.121Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$HBzmlMy0yNNNr3i62tZ00H$RIDfOdmtmPW2xebghGzdSbZMVZ3GD1hXjdKk1tbnE2U=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "ivanovak",
+    "first_name": "Кира",
+    "last_name": "Иванова",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-22T11:36:46.866Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$5nqmp9q7nMxlBrgH1zyIP7$JEXYZSygVp9LKhHbHuNs7hqlDFw3IKEon+e94lIa4Yk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "savkovak2",
+    "first_name": "Кира",
+    "last_name": "Савкова",
+    "email": "teacher@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-04-22T11:37:30.099Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "!G9sxOl2EdlQKgadJ3Mh2RJHj2FHThAxokU51C0Hw",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "m",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-04T10:36:01.298Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$m0cjz8eNteAesTrXXRlOzc$4j5B7oFBEmstgEnox/rQshutDV3mt5/4r8dRrvYiZVg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "petrovai",
+    "first_name": "Ирина",
+    "last_name": "Петрова",
+    "email": "parent@example.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-04T10:36:01.307Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$5yXXfpsPlLN25FtepjgrZq$HCOUvVKqzA5L7vO1fUpDwOtAmE6caLJA98aC0j++Tpg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "ivanovak2",
+    "first_name": "Кира",
+    "last_name": "Иванова",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-12T07:47:34.913Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$eMhD8bleDKHz5CJE8yfteZ$676bgyt/PZH1roz1P0S7gcbbMr0MjQAUjsKYsNdPzqk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "ivanovi",
+    "first_name": "Иван",
+    "last_name": "Иванов",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-12T17:22:47.365Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$SAqqo649EDQ9C1dfuiIcQT$WHf3m9Hv0Q+XCgMkNZU/qW6MXNnycfANLc7gO5XZlAQ=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "sidorovaa",
+    "first_name": "Анна",
+    "last_name": "Сидорова",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-12T17:22:47.582Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$uUyqDwbGTTJJFiWLYql0yu$WDi4uCyrdfapQP/GXcPRM/uIqWzdSQ8ygwz9CZ2x00I=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "petrovm",
+    "first_name": "Максим",
+    "last_name": "Петров",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-12T17:22:47.769Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$yENhWcgeJuwPoWqMr6zbKz$Ndv2VxdUBohF3EUMSw7n5Ay/dcQJH7Gie3SlnGMEGXM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "kuznecovam",
+    "first_name": "Мария",
+    "last_name": "Кузнецова",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-12T17:22:47.963Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$0hEq9Gp9LOBo6oQY3EFCRd$CeU5uT2smCcIfeTbXq3LBd+k3204LVUwq+PrqQl+IEE=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "tmp_social_manager",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-05-12T19:38:23.262Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "99k6fusqoc2t772dj3vubaxr9mzxrkcn",
+  "fields": {
+    "session_data": ".eJxVjDsOwjAQBe_iGlnetbOOKek5g7X-4QBypDipEHeHSCmgfTPzXsLztla_9bz4KYmzMOL0uwWOj9x2kO7cbrOMc1uXKchdkQft8jqn_Lwc7t9B5V6_NViEOLDWI5RgLaJLColsJBgpMioC0ARYnE4uDkoZQg3BYAEFNjvx_gCglzXd:1wKh6h:4A5gTYBZS0ExWtnsoHKqrTjBEBuLfKs9tYhkRfeBXXY",
+    "expire_date": "2026-05-20T18:36:27.890Z"
+  }
+},
+{
+  "model": "messenger.group",
+  "pk": 1,
+  "fields": {
+    "name": "В1222",
+    "description": ""
+  }
+},
+{
+  "model": "messenger.group",
+  "pk": 4,
+  "fields": {
+    "name": "B4212",
+    "description": ""
+  }
+},
+{
+  "model": "messenger.group",
+  "pk": 5,
+  "fields": {
+    "name": "1213",
+    "description": ""
+  }
+},
+{
+  "model": "messenger.group",
+  "pk": 6,
+  "fields": {
+    "name": "4212",
+    "description": ""
+  }
+},
+{
+  "model": "messenger.group",
+  "pk": 7,
+  "fields": {
+    "name": "1313",
+    "description": ""
+  }
+},
+{
+  "model": "messenger.group",
+  "pk": 8,
+  "fields": {
+    "name": "2131",
+    "description": ""
+  }
+},
+{
+  "model": "messenger.teacher",
+  "pk": 1,
+  "fields": {
+    "first_name": "Кира",
+    "last_name": "Савкова",
+    "email": "teacher@gmail.com",
+    "phone": "+79652471368",
+    "user": [
+      "savkovak2"
+    ],
+    "initial_password": "wiJMZH5eKW",
+    "groups": [
+      1
+    ]
+  }
+},
+{
+  "model": "messenger.parent",
+  "pk": 1,
+  "fields": {
+    "first_name": "Кира",
+    "last_name": "Савкова",
+    "phone": "+79652471368",
+    "email": "mcke@gmail.com",
+    "user": [
+      "savkovak"
+    ],
+    "initial_password": "fF1ltRjf2d"
+  }
+},
+{
+  "model": "messenger.parent",
+  "pk": 2,
+  "fields": {
+    "first_name": "Ирина",
+    "last_name": "Петрова",
+    "phone": "",
+    "email": "parent@example.com",
+    "user": [
+      "petrovai"
+    ],
+    "initial_password": "duX9sveUMl"
+  }
+},
+{
+  "model": "messenger.student",
+  "pk": 1,
+  "fields": {
+    "first_name": "Кира",
+    "last_name": "Иванова",
+    "group": 1,
+    "notes": "",
+    "user": [
+      "ivanovak2"
+    ],
+    "initial_password": "aRNxfz9AAc",
+    "parents": [
+      1
+    ]
+  }
+},
+{
+  "model": "messenger.student",
+  "pk": 2,
+  "fields": {
+    "first_name": "Иван",
+    "last_name": "Иванов",
+    "group": 5,
+    "notes": "Группа 1213, родитель по email",
+    "user": [
+      "ivanovi"
+    ],
+    "initial_password": "eMiuHDHbhm",
+    "parents": [
+      2
+    ]
+  }
+},
+{
+  "model": "messenger.student",
+  "pk": 3,
+  "fields": {
+    "first_name": "Анна",
+    "last_name": "Сидорова",
+    "group": 4,
+    "notes": "Группа 4212, другой родитель",
+    "user": [
+      "sidorovaa"
+    ],
+    "initial_password": "P8C7sYUmRA",
+    "parents": [
+      1
+    ]
+  }
+},
+{
+  "model": "messenger.student",
+  "pk": 4,
+  "fields": {
+    "first_name": "Максим",
+    "last_name": "Петров",
+    "group": 4,
+    "notes": "Группа B4212, без родителей",
+    "user": [
+      "petrovm"
+    ],
+    "initial_password": "4EPWom7YUQ",
+    "parents": []
+  }
+},
+{
+  "model": "messenger.student",
+  "pk": 5,
+  "fields": {
+    "first_name": "Мария",
+    "last_name": "Кузнецова",
+    "group": 8,
+    "notes": "Группа 2131, два родителя через точку с запятой",
+    "user": [
+      "kuznecovam"
+    ],
+    "initial_password": "94nsAcsD3L",
+    "parents": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 1,
+  "fields": {
+    "subject": 1,
+    "method_number": 1,
+    "title": "Урок 1. ООП",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 3,
+  "fields": {
+    "subject": 1,
+    "method_number": 2,
+    "title": "Урок 2.",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 4,
+  "fields": {
+    "subject": 2,
+    "method_number": 1,
+    "title": "Урок 1",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [
+      {
+        "type": "heading",
+        "text": "cfrdcr",
+        "style": {
+          "textColor": "#1d2433",
+          "fontSize": 32,
+          "textAlign": "left",
+          "maxWidth": 100,
+          "radius": 10,
+          "bgColor": "transparent",
+          "captionColor": "#66758f",
+          "captionSize": 12
+        }
+      }
+    ],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 5,
+  "fields": {
+    "subject": 2,
+    "method_number": 2,
+    "title": "Урок 2",
+    "description": "Урок",
+    "material_url": "",
+    "content_blocks": [
+      {
+        "type": "heading",
+        "text": "сусуы",
+        "style": {
+          "textColor": "#1d2433",
+          "fontSize": 32,
+          "textAlign": "left",
+          "maxWidth": 100,
+          "radius": 10,
+          "bgColor": "transparent",
+          "captionColor": "#66758f",
+          "captionSize": 12
+        }
+      }
+    ],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 6,
+  "fields": {
+    "subject": 2,
+    "method_number": 3,
+    "title": "Урок 3",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 7,
+  "fields": {
+    "subject": 2,
+    "method_number": 4,
+    "title": "Урок 4",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 8,
+  "fields": {
+    "subject": 2,
+    "method_number": 5,
+    "title": "Урок 5",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 9,
+  "fields": {
+    "subject": 2,
+    "method_number": 6,
+    "title": "Урок 6",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 10,
+  "fields": {
+    "subject": 2,
+    "method_number": 7,
+    "title": "Урок 7",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 11,
+  "fields": {
+    "subject": 2,
+    "method_number": 8,
+    "title": "Урок 8",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 12,
+  "fields": {
+    "subject": 2,
+    "method_number": 9,
+    "title": "Урок 9",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 13,
+  "fields": {
+    "subject": 2,
+    "method_number": 10,
+    "title": "Урок 10",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 14,
+  "fields": {
+    "subject": 2,
+    "method_number": 11,
+    "title": "Урок 11",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.methodpackage",
+  "pk": 15,
+  "fields": {
+    "subject": 2,
+    "method_number": 12,
+    "title": "Урок 12",
+    "description": "",
+    "material_url": "",
+    "content_blocks": [],
+    "attachment": ""
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 1,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-04-22",
+    "weekday": 2,
+    "lesson_number": 1,
+    "start_time": "13:00:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 2,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-04-22",
+    "weekday": 2,
+    "lesson_number": 2,
+    "start_time": "14:30:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 3,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-04-29",
+    "weekday": 2,
+    "lesson_number": 3,
+    "start_time": "13:00:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 4,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-04-29",
+    "weekday": 2,
+    "lesson_number": 4,
+    "start_time": "14:30:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 5,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-05-06",
+    "weekday": 2,
+    "lesson_number": 5,
+    "start_time": "13:00:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 6,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-05-06",
+    "weekday": 2,
+    "lesson_number": 6,
+    "start_time": "14:30:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 7,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-05-13",
+    "weekday": 2,
+    "lesson_number": 7,
+    "start_time": "13:00:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 8,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-05-13",
+    "weekday": 2,
+    "lesson_number": 8,
+    "start_time": "14:30:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 9,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-05-20",
+    "weekday": 2,
+    "lesson_number": 9,
+    "start_time": "13:00:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 10,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-05-20",
+    "weekday": 2,
+    "lesson_number": 10,
+    "start_time": "14:30:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 11,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-05-27",
+    "weekday": 2,
+    "lesson_number": 11,
+    "start_time": "13:00:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.scheduleslot",
+  "pk": 12,
+  "fields": {
+    "group": 1,
+    "lesson_topic": null,
+    "lesson_date": "2026-05-27",
+    "weekday": 2,
+    "lesson_number": 12,
+    "start_time": "14:30:00",
+    "duration_minutes": 80,
+    "method_package": 1,
+    "moved_from_date": null
+  }
+},
+{
+  "model": "messenger.holiday",
+  "pk": 5,
+  "fields": {
+    "date": "2026-05-01",
+    "title": "Майский праздник",
+    "group": 7,
+    "created_at": "2026-05-12T17:15:30.752Z"
+  }
+},
+{
+  "model": "messenger.holiday",
+  "pk": 6,
+  "fields": {
+    "date": "2026-05-01",
+    "title": "Майский праздник",
+    "group": 6,
+    "created_at": "2026-05-12T17:15:30.757Z"
+  }
+},
+{
+  "model": "messenger.holiday",
+  "pk": 7,
+  "fields": {
+    "date": "2026-09-01",
+    "title": "День знаний",
+    "group": null,
+    "created_at": "2026-05-12T17:15:30.758Z"
+  }
+},
+{
+  "model": "messenger.holiday",
+  "pk": 8,
+  "fields": {
+    "date": "2026-12-31",
+    "title": "Новогодние каникулы",
+    "group": null,
+    "created_at": "2026-05-12T17:15:30.759Z"
+  }
+},
+{
+  "model": "messenger.subject",
+  "pk": 1,
+  "fields": {
+    "name": "Python Senior"
+  }
+},
+{
+  "model": "messenger.subject",
+  "pk": 2,
+  "fields": {
+    "name": "Python Junior"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 1,
+  "fields": {
+    "group": 1,
+    "room_type": "parents",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-04-22T11:34:05.553Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 2,
+  "fields": {
+    "group": 1,
+    "room_type": "students",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-04-22T11:34:05.554Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 3,
+  "fields": {
+    "group": 1,
+    "room_type": "management",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-04-22T11:40:08.166Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 14,
+  "fields": {
+    "group": 4,
+    "room_type": "parents",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:13.883Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 15,
+  "fields": {
+    "group": 4,
+    "room_type": "students",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:13.884Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 16,
+  "fields": {
+    "group": 5,
+    "room_type": "parents",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:17.951Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 17,
+  "fields": {
+    "group": 5,
+    "room_type": "students",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:17.953Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 18,
+  "fields": {
+    "group": 4,
+    "room_type": "management",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:18.990Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 19,
+  "fields": {
+    "group": 5,
+    "room_type": "management",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:18.990Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 24,
+  "fields": {
+    "group": 6,
+    "room_type": "parents",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:23.871Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 25,
+  "fields": {
+    "group": 6,
+    "room_type": "students",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:23.872Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 26,
+  "fields": {
+    "group": 7,
+    "room_type": "parents",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:30.149Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 27,
+  "fields": {
+    "group": 7,
+    "room_type": "students",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:30.150Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 28,
+  "fields": {
+    "group": 6,
+    "room_type": "management",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:30.984Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 29,
+  "fields": {
+    "group": 7,
+    "room_type": "management",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:30.984Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 34,
+  "fields": {
+    "group": 8,
+    "room_type": "parents",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:35.360Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 35,
+  "fields": {
+    "group": 8,
+    "room_type": "students",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:35.361Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 36,
+  "fields": {
+    "group": 8,
+    "room_type": "management",
+    "direct_user_a": null,
+    "direct_user_b": null,
+    "created_at": "2026-05-11T22:43:36.972Z"
+  }
+},
+{
+  "model": "messenger.chatroom",
+  "pk": 37,
+  "fields": {
+    "group": 1,
+    "room_type": "direct",
+    "direct_user_a": [
+      "manager1"
+    ],
+    "direct_user_b": [
+      "m"
+    ],
+    "created_at": "2026-05-11T23:08:57.971Z"
+  }
+},
+{
+  "model": "messenger.message",
+  "pk": 1,
+  "fields": {
+    "group": 1,
+    "room": 2,
+    "sender": null,
+    "sender_type": "teacher",
+    "sender_name": "Савкова Кира",
+    "text": "Ребята, всем привет!",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-24T20:42:34.700Z"
+  }
+},
+{
+  "model": "messenger.message",
+  "pk": 2,
+  "fields": {
+    "group": 1,
+    "room": 1,
+    "sender": null,
+    "sender_type": "teacher",
+    "sender_name": "Савкова Кира",
+    "text": "Добрый вечер!",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-24T20:42:49.371Z"
+  }
+},
+{
+  "model": "messenger.message",
+  "pk": 3,
+  "fields": {
+    "group": 1,
+    "room": 1,
+    "sender": null,
+    "sender_type": "teacher",
+    "sender_name": "Савкова Кира",
+    "text": "",
+    "attachment": "chat_attachments/МКА_Arduino_ДЗ_1_.pdf",
+    "attachment_name": "МКА_Arduino_ДЗ 1_.pdf",
+    "created_at": "2026-04-24T20:42:58.524Z"
+  }
+},
+{
+  "model": "messenger.message",
+  "pk": 4,
+  "fields": {
+    "group": 1,
+    "room": 1,
+    "sender": null,
+    "sender_type": "manager",
+    "sender_name": "manager1",
+    "text": "Здравствуйте",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-26T13:25:47.922Z"
+  }
+},
+{
+  "model": "messenger.message",
+  "pk": 5,
+  "fields": {
+    "group": 1,
+    "room": 1,
+    "sender": null,
+    "sender_type": "manager",
+    "sender_name": "manager1",
+    "text": "",
+    "attachment": "chat_attachments/МКА_Blender_VFX_ДЗ_3_2025_1.pdf",
+    "attachment_name": "МКА_Blender VFX_ДЗ_3_2025 (1).pdf",
+    "created_at": "2026-04-26T13:26:00.043Z"
+  }
+},
+{
+  "model": "messenger.message",
+  "pk": 6,
+  "fields": {
+    "group": 1,
+    "room": 1,
+    "sender": null,
+    "sender_type": "teacher",
+    "sender_name": "Савкова Кира",
+    "text": "привет",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-26T13:35:54.545Z"
+  }
+},
+{
+  "model": "messenger.message",
+  "pk": 7,
+  "fields": {
+    "group": 1,
+    "room": 2,
+    "sender": null,
+    "sender_type": "student",
+    "sender_name": "Иванова Кира",
+    "text": "здравствуйте",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-26T13:39:24.590Z"
+  }
+},
+{
+  "model": "messenger.message",
+  "pk": 8,
+  "fields": {
+    "group": 1,
+    "room": 3,
+    "sender": null,
+    "sender_type": "manager",
+    "sender_name": "manager1",
+    "text": "123",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-05-06T17:43:18.915Z"
+  }
+},
+{
+  "model": "messenger.message",
+  "pk": 10,
+  "fields": {
+    "group": 1,
+    "room": 3,
+    "sender": [
+      "savkovak2"
+    ],
+    "sender_type": "teacher",
+    "sender_name": "Савкова Кира",
+    "text": "привет!",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-05-12T06:44:00.394Z"
+  }
+},
+{
+  "model": "messenger.event",
+  "pk": 1,
+  "fields": {
+    "group": 1,
+    "title": "Олимпиада",
+    "description": "Приходите!",
+    "event_date": "2026-04-27",
+    "media_type": "none",
+    "media_url": "",
+    "created_at": "2026-04-26T13:28:01.019Z"
+  }
+},
+{
+  "model": "messenger.feedpost",
+  "pk": 1,
+  "fields": {
+    "group": 1,
+    "author_name": "manager1",
+    "text": "Сегодня прошло интересное занятие!",
+    "media_type": "image",
+    "media_url": "http://127.0.0.1:8000/media/uploads/%D0%91%D0%B5%D0%B7%20%D0%BD%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20(1).png",
+    "created_at": "2026-04-26T13:28:27.343Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 1,
+  "fields": {
+    "method_package": 1,
+    "teacher": 1,
+    "granted_by": [
+      "harrraki"
+    ],
+    "deadline": "2026-04-25",
+    "can_edit": true,
+    "status": "todo",
+    "notes": "",
+    "created_at": "2026-04-22T11:39:09.902Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 3,
+  "fields": {
+    "method_package": 4,
+    "teacher": 1,
+    "granted_by": [
+      "harrraki"
+    ],
+    "deadline": "2026-06-12",
+    "can_edit": false,
+    "status": "done",
+    "notes": "",
+    "created_at": "2026-04-24T21:07:28.854Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 4,
+  "fields": {
+    "method_package": 5,
+    "teacher": 1,
+    "granted_by": [
+      "harrraki"
+    ],
+    "deadline": "2026-06-12",
+    "can_edit": false,
+    "status": "review",
+    "notes": "",
+    "created_at": "2026-04-24T21:07:28.868Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 5,
+  "fields": {
+    "method_package": 6,
+    "teacher": 1,
+    "granted_by": [
+      "harrraki"
+    ],
+    "deadline": "2026-06-12",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "",
+    "created_at": "2026-04-24T21:07:28.875Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 6,
+  "fields": {
+    "method_package": 7,
+    "teacher": 1,
+    "granted_by": [
+      "harrraki"
+    ],
+    "deadline": "2026-06-12",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "",
+    "created_at": "2026-04-24T21:07:28.880Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 7,
+  "fields": {
+    "method_package": 8,
+    "teacher": 1,
+    "granted_by": [
+      "harrraki"
+    ],
+    "deadline": "2026-06-12",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "",
+    "created_at": "2026-04-24T21:07:28.885Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 8,
+  "fields": {
+    "method_package": 14,
+    "teacher": 1,
+    "granted_by": [
+      "harrraki"
+    ],
+    "deadline": "2026-06-12",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "",
+    "created_at": "2026-04-24T21:07:28.891Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 9,
+  "fields": {
+    "method_package": 15,
+    "teacher": 1,
+    "granted_by": [
+      "harrraki"
+    ],
+    "deadline": "2026-06-12",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "",
+    "created_at": "2026-04-24T21:07:28.896Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 10,
+  "fields": {
+    "method_package": 9,
+    "teacher": 1,
+    "granted_by": [
+      "metod1"
+    ],
+    "deadline": "2026-04-29",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "внимание на картинки",
+    "created_at": "2026-04-26T13:30:41.948Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 11,
+  "fields": {
+    "method_package": 10,
+    "teacher": 1,
+    "granted_by": [
+      "metod1"
+    ],
+    "deadline": "2026-04-29",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "внимание на картинки",
+    "created_at": "2026-04-26T13:30:41.951Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 12,
+  "fields": {
+    "method_package": 11,
+    "teacher": 1,
+    "granted_by": [
+      "metod1"
+    ],
+    "deadline": "2026-04-29",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "внимание на картинки",
+    "created_at": "2026-04-26T13:30:41.952Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 13,
+  "fields": {
+    "method_package": 12,
+    "teacher": 1,
+    "granted_by": [
+      "metod1"
+    ],
+    "deadline": "2026-04-29",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "внимание на картинки",
+    "created_at": "2026-04-26T13:30:41.953Z"
+  }
+},
+{
+  "model": "messenger.methodassignment",
+  "pk": 14,
+  "fields": {
+    "method_package": 13,
+    "teacher": 1,
+    "granted_by": [
+      "metod1"
+    ],
+    "deadline": "2026-04-29",
+    "can_edit": false,
+    "status": "todo",
+    "notes": "внимание на картинки",
+    "created_at": "2026-04-26T13:30:41.953Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 1,
+  "fields": {
+    "assignment": 3,
+    "sender": [
+      "savkovak2"
+    ],
+    "sender_role": "teacher",
+    "sender_name": "Савкова Кира",
+    "text": "в каком формате картинки прикрепить?",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-24T21:09:03.971Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 2,
+  "fields": {
+    "assignment": 3,
+    "sender": [
+      "metod1"
+    ],
+    "sender_role": "methodist",
+    "sender_name": "metod1",
+    "text": "давай в пнг",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-24T21:10:00.495Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 3,
+  "fields": {
+    "assignment": 3,
+    "sender": [
+      "savkovak2"
+    ],
+    "sender_role": "teacher",
+    "sender_name": "Савкова Кира",
+    "text": "Отправлено на проверку.",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-24T21:10:17.784Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 4,
+  "fields": {
+    "assignment": 3,
+    "sender": [
+      "metod1"
+    ],
+    "sender_role": "methodist",
+    "sender_name": "metod1",
+    "text": "Методпакет подтвержден и опубликован.",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-24T21:10:47.122Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 5,
+  "fields": {
+    "assignment": 10,
+    "sender": [
+      "metod1"
+    ],
+    "sender_role": "methodist",
+    "sender_name": "metod1",
+    "text": "внимание на картинки",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-26T13:30:41.950Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 6,
+  "fields": {
+    "assignment": 11,
+    "sender": [
+      "metod1"
+    ],
+    "sender_role": "methodist",
+    "sender_name": "metod1",
+    "text": "внимание на картинки",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-26T13:30:41.951Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 7,
+  "fields": {
+    "assignment": 12,
+    "sender": [
+      "metod1"
+    ],
+    "sender_role": "methodist",
+    "sender_name": "metod1",
+    "text": "внимание на картинки",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-26T13:30:41.952Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 8,
+  "fields": {
+    "assignment": 13,
+    "sender": [
+      "metod1"
+    ],
+    "sender_role": "methodist",
+    "sender_name": "metod1",
+    "text": "внимание на картинки",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-26T13:30:41.953Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 9,
+  "fields": {
+    "assignment": 14,
+    "sender": [
+      "metod1"
+    ],
+    "sender_role": "methodist",
+    "sender_name": "metod1",
+    "text": "внимание на картинки",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-26T13:30:41.954Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 10,
+  "fields": {
+    "assignment": 4,
+    "sender": [
+      "savkovak2"
+    ],
+    "sender_role": "teacher",
+    "sender_name": "Савкова Кира",
+    "text": "Отправлено на проверку.",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-04-26T13:36:51.408Z"
+  }
+},
+{
+  "model": "messenger.methodassignmentcomment",
+  "pk": 11,
+  "fields": {
+    "assignment": 4,
+    "sender": [
+      "savkovak2"
+    ],
+    "sender_role": "teacher",
+    "sender_name": "Савкова Кира",
+    "text": "добрый день!",
+    "attachment": "",
+    "attachment_name": "",
+    "created_at": "2026-05-11T23:53:21.376Z"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "savkovak"
+    ],
+    "role": "parent"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "metod1"
+    ],
+    "role": "methodist"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "manager1"
+    ],
+    "role": "manager"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "ivanovak"
+    ],
+    "role": "student"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "savkovak2"
+    ],
+    "role": "teacher"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "m"
+    ],
+    "role": "manager"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "petrovai"
+    ],
+    "role": "parent"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "ivanovak2"
+    ],
+    "role": "student"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "ivanovi"
+    ],
+    "role": "student"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "sidorovaa"
+    ],
+    "role": "student"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "petrovm"
+    ],
+    "role": "student"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "kuznecovam"
+    ],
+    "role": "student"
+  }
+},
+{
+  "model": "messenger.userprofile",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "tmp_social_manager"
+    ],
+    "role": "manager"
+  }
+}
+]
